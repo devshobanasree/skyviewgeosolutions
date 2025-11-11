@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* // green
+// blue
+// black */
+
+/*
+#00aeef
+#f58220
+*/
+
+.styles-module_whatsappButton__tVits {
+  left: 2rem;
+}
+
+.styles-module_whatsappChatBox__MdQ5U,
+.styles-module_open__R8NqR {
+  left: 2rem;
+}
+
+.styles-module_chatFooter__TGv0P > form > button {
+  justify-self: center;
+}
+
+.details-cover {
+  padding: 0em 1em 0em 0em;
+  background-image: url('../public/bg_img-shape-color.png');
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  background-size: 90% auto;
+}
+
+.details-cover img {
+  -webkit-mask-image: url('../public/masking_img.png');
+  -webkit-mask-size: contain;
+  -webkit-mask-position: center center;
+  -webkit-mask-repeat: no-repeat;
+}
